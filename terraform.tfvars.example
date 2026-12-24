@@ -1,3 +1,7 @@
 resource_group_name = "rg-devops-portfolio"
 location            = "Central India"
 environment         = "dev"
+
+storage_account_name      = "stdevopsportfolio123"
+storage_account_tier      = "Standard"
+storage_replication_type  = "LRS"

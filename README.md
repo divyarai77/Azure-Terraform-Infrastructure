@@ -6,6 +6,17 @@ This project demonstrates how to provision Azure infrastructure using Terraform.
 
 ## Resources
 - Azure Resource Group
+- Azure Storage Account (Standard LRS)
+- Azure Blob Storage Container (Private Access)
+
+## Terraform Features
+- Infrastructure as Code (IaC)
+- Input Variables
+- Resource Referencing
+- Azure Resource Provisioning
+- Private Storage Container
+- Resource Tagging
+- Terraform State Management
 
 ## Tools & Technologies
 - Microsoft Azure
@@ -21,6 +32,7 @@ This project demonstrates how to provision Azure infrastructure using Terraform.
 - terraform.tfvars - Actual variable values
 - terraform.tfvars.example - Sample variable values
 - .gitignore - Files excluded from Git
+- .terraform.lock.hcl - Provider dependency lock file
 
 ## Terraform Commands
 
